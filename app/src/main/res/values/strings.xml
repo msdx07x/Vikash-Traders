@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Apni Dukan</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_list">Make List</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="search_hint">Search products, brands, items…</string>
+    <string name="all_categories">All</string>
+    <string name="out_of_stock">OUT OF STOCK</string>
+    <string name="in_stock">IN STOCK</string>
+    <string name="add_to_cart">+ Cart</string>
+    <string name="add_to_list">+ List</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="submit">Submit</string>
+    <string name="close">Close</string>
+
+    <string name="default_shop_name">Apni Dukan</string>
+    <string name="default_shop_address">Your trusted neighborhood store</string>
+    <string name="notice_badge">LATEST UPDATE</string>
+    <string name="hero_tagline">Fresh stock &amp; daily essentials</string>
+    <string name="hero_subtitle">Direct local delivery • Order on WhatsApp</string>
+    <string name="no_products_title">No products found</string>
+    <string name="no_products_hint">Try a different search keyword or category, or check back after the shop adds items.</string>
+    <string name="product_details">Product Details</string>
+    <string name="customer_qa">Customer Q&amp;A</string>
+    <string name="ask_question_hint">Ask a doubt about this product…</string>
+    <string name="ask_button">Ask</string>
+    <string name="admin_reply_label">Shopkeeper Reply</string>
+    <string name="no_questions_yet">No questions yet. Be the first to ask!</string>
+
+    <string name="cart_title">Shopping Cart</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_hint">Browse products on Home and tap + Cart to build your order.</string>
+    <string name="delivery_details">Delivery Details</string>
+    <string name="customer_name">Your Name</string>
+    <string name="customer_mobile">Mobile Number</string>
+    <string name="delivery_address">Full Delivery Address</string>
+    <string name="order_on_whatsapp">Order on WhatsApp</string>
+    <string name="total_bill">Total Bill</string>
+
+    <string name="parchi_title">Saman Ki Parchi</string>
+    <string name="parchi_subtitle">Traditional digital shopping slip</string>
+    <string name="download_parchi">Download Parchi as Image</string>
+    <string name="share_parchi">Share Parchi</string>
+    <string name="add_custom_item">Add Custom Item</string>
+    <string name="total_estimate">Total Estimate</string>
+    <string name="list_empty_title">Your Parchi is empty</string>
+    <string name="list_empty_hint">Tap + List on any product or add a custom item below to prepare your shopping slip.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="appearance_section">Appearance</string>
+    <string name="dark_mode_title">Dark Mode</string>
+    <string name="dark_mode_subtitle">Switch between crisp light and sleek dark theme</string>
+    <string name="notifications_title">New Stock &amp; Notice Alerts</string>
+    <string name="notifications_subtitle">Get notified when new products or offers arrive</string>
+    <string name="account_section">Customer Account (Optional)</string>
+    <string name="admin_section">Shopkeeper Admin Panel</string>
+    <string name="admin_password_hint">Enter admin password</string>
+    <string name="unlock_admin">Unlock Admin Panel</string>
+    <string name="admin_logout">Lock Admin</string>
+    <string name="joined_users_label">Joined Shoppers</string>
+
+    <string name="cd_shop_logo">Shop logo</string>
+    <string name="cd_home_banner">Shop banner</string>
+    <string name="cd_product_image">Product image</string>
+    <string name="cd_cart_button">Open shopping cart</string>
+    <string name="cd_list_button">Open shopping list</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_remove_item">Remove item</string>
+    <string name="cd_empty_cart">Empty shopping basket</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Apni Dukan",
+  "description": "Local shopping app with live catalog, Q&A, WhatsApp ordering, printable Saman Ki Parchi receipt, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
